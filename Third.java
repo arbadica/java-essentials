@@ -3,6 +3,7 @@ public class Third {
         demoIFElse(34);
         demoLadderIFElse(86);
         demoSwitch(12,6,'*');
+        whileLoop(1);
     }
 
     public static void demoIFElse(int age){
@@ -60,6 +61,13 @@ public class Third {
              break;
              default:
              System.out.println("Invalid Operator");
+        }
+    }
+
+    public static void whileLoop(int x) {
+        while(x<=5){
+            System.out.println(x);
+            x++;
         }
     }
 }
